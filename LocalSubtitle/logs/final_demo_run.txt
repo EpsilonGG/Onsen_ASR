@@ -1,0 +1,16 @@
+task_id: task-final-demo
+generated files:
+  metadata: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\metadata.json
+  audio_info: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\audio_info.json
+  extraction: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\extraction.json
+  asr_raw: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\asr_raw.json
+  aligned: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\aligned.json
+  segmentation: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\segmentation.json
+  corrected: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\corrected.json
+  final: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\final.json
+  srt: E:\ASR\LocalSubtitle\workspace\tasks\task-final-demo\output.srt
+  exported_srt: E:\ASR\LocalSubtitle\workspace\output\task-final-demo.srt
+  exported_json: E:\ASR\LocalSubtitle\workspace\output\task-final-demo.json
+warning: ffprobe not found; audio parameters were read from the WAV header only.
+warning: FFmpeg not found; WAV copied byte-for-byte as working audio.
+NOTE: Mock ASR output is for pipeline testing only; it is NOT real transcription.

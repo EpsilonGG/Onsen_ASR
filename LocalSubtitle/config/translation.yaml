@@ -1,0 +1,3 @@
+# Translation is disabled in the MVP. No Japanese text is copied into Chinese fields.
+enabled: false
+backend: "none"

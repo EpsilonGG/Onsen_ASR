@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "note": "Candidates only. No weights are installed or downloaded by the MVP. Sizes are planning estimates, not measured values.",
+  "models": [
+    {
+      "name": "cohere-asr-ja",
+      "category": "asr",
+      "version": "v0.1 (base: cohere-transcribe-03-2026)",
+      "source_url": "https://huggingface.co/efwkjn/cohere-asr-ja",
+      "local_path": "models/asr/cohere-asr-ja",
+      "estimated_size_bytes": 4294967296,
+      "actual_size_bytes": 0,
+      "license": "base model Apache-2.0; finetune terms must be verified",
+      "installed": false,
+      "notes": "2B params. Not suitable for the current 8GB RAM / no-AVX2 host without measured quantized inference."
+    },
+    {
+      "name": "kotoba-whisper-v2.0",
+      "category": "asr",
+      "version": "v2.0",
+      "source_url": "https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0",
+      "local_path": "models/asr/kotoba-whisper",
+      "estimated_size_bytes": 1633181696,
+      "actual_size_bytes": 0,
+      "license": "apache-2.0",
+      "installed": false,
+      "notes": "756M params; GGML q4_0 about 444 MB exists. Best local candidate, but CPU speed without AVX2 must be measured."
+    },
+    {
+      "name": "qwen3-asr-1.7b",
+      "category": "asr",
+      "version": "1.7B",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+      "local_path": "models/asr/qwen3-asr",
+      "estimated_size_bytes": 5046586573,
+      "actual_size_bytes": 0,
+      "license": "apache-2.0",
+      "installed": false,
+      "notes": "About 4.7 GB BF16 weights; common deployments require AVX2 and 16GB RAM. Not viable on this host."
+    },
+    {
+      "name": "wav2vec2-aligner-ja",
+      "category": "aligner",
+      "version": "WhisperX/CrispASR language-specific CTC aligner",
+      "source_url": "https://github.com/CrispStrobe/CrispASR",
+      "local_path": "models/aligner/wav2vec2-aligner-ja",
+      "estimated_size_bytes": 524288000,
+      "actual_size_bytes": 0,
+      "license": "to verify for the exact checkpoint",
+      "installed": false,
+      "notes": "Quantized GGUF preferred; verify leading silence and Japanese boundary behaviour."
+    },
+    {
+      "name": "qwen3-forced-aligner",
+      "category": "aligner",
+      "version": "to verify",
+      "source_url": "to verify",
+      "local_path": "models/aligner/qwen3-forced-aligner",
+      "estimated_size_bytes": 1073741824,
+      "actual_size_bytes": 0,
+      "license": "to verify",
+      "installed": false,
+      "notes": "Reserved as a multilingual comparison candidate; no installation attempted."
+    },
+    {
+      "name": "sakura-1.5b-gguf",
+      "category": "translator",
+      "version": "Sakura-1.5B-Qwen2.5-v1.0-GGUF",
+      "source_url": "https://huggingface.co/SakuraLLM/Sakura-1.5B-Qwen2.5-v1.0-GGUF",
+      "local_path": "models/translator/sakura-1.5b",
+      "estimated_size_bytes": 2147483648,
+      "actual_size_bytes": 0,
+      "license": "cc-by-nc-sa-4.0 (non-commercial)",
+      "installed": false,
+      "notes": "MVP never installs translation models. License restriction applies in cloud deployments too."
+    },
+    {
+      "name": "hy-mt2-1.8b-gguf",
+      "category": "translator",
+      "version": "Hy-MT2-1.8B-GGUF",
+      "source_url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF",
+      "local_path": "models/translator/hy-mt2-1.8b",
+      "estimated_size_bytes": 1215752192,
+      "actual_size_bytes": 0,
+      "license": "apache-2.0",
+      "installed": false,
+      "notes": "Independent translation comparison; Q4_K_M about 1.13GB, 1.25-bit about 440MB. Cloud 7B/30B variants also open source."
+    }
+  ]
+}

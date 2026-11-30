@@ -1,0 +1,23 @@
+# Audio extraction policy. The original input is never modified.
+preserve_original: true
+working_format: wav
+preserve_channels: true
+
+# MVP supports "source" only: do not resample or downmix implicitly.
+sample_rate_strategy: source
+sample_rate: null
+channels_strategy: source
+channels: null
+bitrate_strategy: source
+bitrate_kbps: null
+
+# Source audio is only saved when explicitly requested; no large copies by default.
+save_source_audio: false
+
+# Honest fallback: a .wav input may be copied byte-for-byte as the working copy
+# when FFmpeg is not installed. This is recorded in metadata, never called ASR.
+allow_wav_passthrough_without_ffmpeg: true
+
+# Leave null to auto-discover from PATH / project tools directory.
+ffmpeg_path: null
+ffprobe_path: null

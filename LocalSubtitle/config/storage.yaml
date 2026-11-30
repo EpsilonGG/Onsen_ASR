@@ -1,0 +1,3 @@
+target_gb: 10
+hard_limit_gb: 15
+reserve_gb: 1

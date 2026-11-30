@@ -1,0 +1,4 @@
+split_on_punctuation: true
+tolerance_ms: 50
+fix_minor_overlaps: false
+min_segment_chars: 1

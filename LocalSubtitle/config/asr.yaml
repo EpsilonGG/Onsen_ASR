@@ -1,0 +1,4 @@
+# Only "mock" produces output in the MVP. Real model adapters are reserved.
+backend: mock
+language: ja
+duration_hint: null

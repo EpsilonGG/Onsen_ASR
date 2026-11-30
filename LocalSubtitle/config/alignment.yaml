@@ -1,0 +1,2 @@
+# Mock alignment preserves ASR timestamps and is never labelled as forced alignment.
+backend: mock
