@@ -1,0 +1,43 @@
+{
+  "language": "ja",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "これはモック認識結果です。"
+    },
+    {
+      "start": 2.5,
+      "end": 5.0,
+      "text": "実際の音声を認識したものではありません。"
+    },
+    {
+      "start": 5.0,
+      "end": 7.5,
+      "text": "パイプラインの動作確認用テキスト。"
+    },
+    {
+      "start": 7.5,
+      "end": 8.0,
+      "text": "これはモック認識結果です。"
+    }
+  ],
+  "metadata": {
+    "backend": "mock",
+    "model": null,
+    "is_mock": true,
+    "mock_warning": "Mock output: for pipeline testing only; not a real Japanese transcription.",
+    "duration_source": "config",
+    "audio_duration": 8.0
+  },
+  "_cache": {
+    "stage": "asr",
+    "version": 1,
+    "fingerprint": "744a3e13cd200b1b5e49c0153e9fee4ef0ed34e894ddd1de4a2119fc86b36ca2",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "source_sha256": "a8d4642f45aae7356d5d66bfaf8381a955531afee8468cf7b0424a738fa646da",
+      "backend": "mock"
+    }
+  }
+}

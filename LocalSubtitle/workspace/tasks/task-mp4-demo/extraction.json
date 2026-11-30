@@ -1,0 +1,37 @@
+{
+  "output_path": "E:\\ASR\\LocalSubtitle\\workspace\\tasks\\task-mp4-demo\\audio\\working.wav",
+  "command": [
+    "E:\\ASR\\ffmpeg\\ffmpeg.exe",
+    "-hide_banner",
+    "-loglevel",
+    "error",
+    "-nostdin",
+    "-n",
+    "-i",
+    "E:\\ASR\\LocalSubtitle\\workspace\\input\\test_video.mp4",
+    "-map",
+    "0:a:0",
+    "-vn",
+    "-sn",
+    "-dn",
+    "-c:a",
+    "pcm_s16le",
+    "E:\\ASR\\LocalSubtitle\\workspace\\tasks\\task-mp4-demo\\audio\\working.wav"
+  ],
+  "mode": "pcm",
+  "codec": "pcm_s16le",
+  "sample_rate": 44100,
+  "channels": 1,
+  "size_bytes": 266318,
+  "source_audio_reused": false,
+  "source_audio_path": null,
+  "_cache": {
+    "stage": "extract",
+    "version": 1,
+    "fingerprint": "4994369363190c5ff4c9c2c6af17bce7604bad5dd6316f8deb1451c8feb240b3",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "source_sha256": "d3d234c3d838c27c412dd27d78d449d96d443d04d35586aca35e20477e0229fc"
+    }
+  }
+}

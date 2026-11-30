@@ -1,0 +1,61 @@
+{
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.5,
+      "text": "これはモック認識結果です。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 1,
+      "source_segment_id": 1,
+      "boundary_method": "original_asr_range"
+    },
+    {
+      "id": 2,
+      "start": 2.5,
+      "end": 3.0,
+      "text": "実際の音声を認識したものではありません。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 2,
+      "source_segment_id": 2,
+      "boundary_method": "original_asr_range"
+    }
+  ],
+  "decisions": [
+    {
+      "source_segment_id": 1,
+      "original_start": 0.0,
+      "original_end": 2.5,
+      "split": false,
+      "resulting_ids": [
+        1
+      ]
+    },
+    {
+      "source_segment_id": 2,
+      "original_start": 2.5,
+      "original_end": 3.0,
+      "split": false,
+      "resulting_ids": [
+        2
+      ]
+    }
+  ],
+  "overlaps": [],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "_cache": {
+    "stage": "segmentation",
+    "version": 1,
+    "fingerprint": "40e3641cebc8258c4d298792ba1689dd271d20f74138c7cf675f6ee9f6840bcd",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "alignment_fingerprint": "d9c0eacbb99caabcd3716776afec12c68dc95b0021579a4821ac9be8fb17d2bf"
+    }
+  }
+}

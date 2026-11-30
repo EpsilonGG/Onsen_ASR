@@ -1,0 +1,21 @@
+{
+  "output_path": "E:\\ASR\\LocalSubtitle\\workspace\\tasks\\task-001\\audio\\working.wav",
+  "command": [],
+  "mode": "wav_passthrough",
+  "codec": "pcm_s16le",
+  "sample_rate": 16000,
+  "channels": 2,
+  "size_bytes": 96044,
+  "source_audio_reused": false,
+  "source_audio_path": null,
+  "warning": "FFmpeg not found; WAV copied byte-for-byte as working audio.",
+  "_cache": {
+    "stage": "extract",
+    "version": 1,
+    "fingerprint": "d8ff9645d96249b9c691210838f22bd619e866c9ca6e70860c45a8387f71308d",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "source_sha256": "6ae469988f519e532a2c79d61e02d68b474fcf85c2e4d79e0a7dbda84092e87c"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "source_path": "E:\\ASR\\LocalSubtitle\\workspace\\input\\sample_ja.wav",
+  "format_name": "wav",
+  "duration": 1.5,
+  "size_bytes": 96044,
+  "audio_streams": [
+    {
+      "index": 0,
+      "codec_name": "pcm_s16le",
+      "codec_long_name": "PCM (WAV header fallback)",
+      "sample_rate": 16000,
+      "channels": 2,
+      "channel_layout": null,
+      "bits_per_sample": 16,
+      "bits_per_raw_sample": null,
+      "bit_rate": 512000,
+      "duration": 1.5,
+      "sample_fmt": "s16"
+    }
+  ],
+  "video_streams": [],
+  "ffprobe_version": null,
+  "primary_audio": {
+    "index": 0,
+    "codec_name": "pcm_s16le",
+    "codec_long_name": "PCM (WAV header fallback)",
+    "sample_rate": 16000,
+    "channels": 2,
+    "channel_layout": null,
+    "bits_per_sample": 16,
+    "bits_per_raw_sample": null,
+    "bit_rate": 512000,
+    "duration": 1.5,
+    "sample_fmt": "s16"
+  },
+  "_cache": {
+    "stage": "probe",
+    "version": 1,
+    "fingerprint": "3eeea2c61f450959009d8796046319713811b23bda6b15430480bc37eb7678d4",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "source_sha256": "6ae469988f519e532a2c79d61e02d68b474fcf85c2e4d79e0a7dbda84092e87c"
+    }
+  }
+}

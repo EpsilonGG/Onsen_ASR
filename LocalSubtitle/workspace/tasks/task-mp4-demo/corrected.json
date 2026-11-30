@@ -1,0 +1,45 @@
+{
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.5,
+      "text": "これはモック認識結果です。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 1,
+      "source_segment_id": 1,
+      "boundary_method": "original_asr_range",
+      "original_japanese": "これはモック認識結果です。",
+      "japanese": "これはモック認識結果です。"
+    },
+    {
+      "id": 2,
+      "start": 2.5,
+      "end": 3.0,
+      "text": "実際の音声を認識したものではありません。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 2,
+      "source_segment_id": 2,
+      "boundary_method": "original_asr_range",
+      "original_japanese": "実際の音声を認識したものではありません。",
+      "japanese": "実際の音声を認識したものではありません。"
+    }
+  ],
+  "metadata": {
+    "enabled": true,
+    "term_count": 0,
+    "changes": [],
+    "note": "Original ASR text is preserved in asr_raw.json."
+  },
+  "_cache": {
+    "stage": "correction",
+    "version": 1,
+    "fingerprint": "fa852de53b8b9e4467a3171452db63d290dc9971e659658b16799a57d825ae0d",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "segmentation_fingerprint": "40e3641cebc8258c4d298792ba1689dd271d20f74138c7cf675f6ee9f6840bcd"
+    }
+  }
+}

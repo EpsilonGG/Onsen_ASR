@@ -1,0 +1,52 @@
+{
+  "source_path": "E:\\ASR\\LocalSubtitle\\workspace\\input\\test_video.mp4",
+  "format_name": "ffmpeg-stderr-fallback",
+  "duration": 3.0,
+  "size_bytes": 65908,
+  "audio_streams": [
+    {
+      "index": 0,
+      "codec_name": "aac",
+      "codec_long_name": null,
+      "sample_rate": 44100,
+      "channels": 1,
+      "channel_layout": null,
+      "bits_per_sample": null,
+      "bits_per_raw_sample": null,
+      "bit_rate": null,
+      "duration": 3.0,
+      "sample_fmt": "fltp"
+    }
+  ],
+  "video_streams": [
+    {
+      "index": 0,
+      "codec_name": "mpeg4",
+      "width": 0,
+      "height": 1
+    }
+  ],
+  "ffprobe_version": "ffmpeg-stderr-fallback",
+  "primary_audio": {
+    "index": 0,
+    "codec_name": "aac",
+    "codec_long_name": null,
+    "sample_rate": 44100,
+    "channels": 1,
+    "channel_layout": null,
+    "bits_per_sample": null,
+    "bits_per_raw_sample": null,
+    "bit_rate": null,
+    "duration": 3.0,
+    "sample_fmt": "fltp"
+  },
+  "_cache": {
+    "stage": "probe",
+    "version": 1,
+    "fingerprint": "77d6da9e190e5533ebbf2cc8b61ddcc278025c703b3c61b814502d6a388368d6",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "source_sha256": "d3d234c3d838c27c412dd27d78d449d96d443d04d35586aca35e20477e0229fc"
+    }
+  }
+}

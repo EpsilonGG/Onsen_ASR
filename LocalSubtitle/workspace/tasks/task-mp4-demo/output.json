@@ -1,0 +1,75 @@
+{
+  "task_id": "task-mp4-demo",
+  "language": "ja",
+  "app_version": "0.1.0-mvp",
+  "generated_at": "2026-11-30T05:34:04+00:00",
+  "source": {
+    "path": "E:\\ASR\\LocalSubtitle\\workspace\\input\\test_video.mp4",
+    "sha256": "d3d234c3d838c27c412dd27d78d449d96d443d04d35586aca35e20477e0229fc",
+    "audio_duration": 3.0
+  },
+  "asr": {
+    "backend": "mock",
+    "metadata": {
+      "backend": "mock",
+      "model": null,
+      "is_mock": true,
+      "mock_warning": "Mock output: for pipeline testing only; not a real Japanese transcription.",
+      "duration_source": "config",
+      "audio_duration": 3.0
+    }
+  },
+  "alignment": {
+    "backend": "mock",
+    "metadata": {
+      "backend": "mock",
+      "model": null,
+      "is_forced_alignment": false,
+      "alignment_source": "mock_passthrough",
+      "warning": "Mock alignment: timestamps copied from ASR; this is NOT forced alignment."
+    }
+  },
+  "translation": {
+    "enabled": false,
+    "status": "disabled",
+    "note": "No translation model ran; Chinese fields are null, never copied from Japanese."
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "warnings": [
+    "ffprobe not found; audio parameters were parsed from ffmpeg -i output."
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.5,
+      "japanese": "これはモック認識結果です。",
+      "asr_source_text": "これはモック認識結果です。",
+      "chinese": null,
+      "speaker": null,
+      "review_required": true,
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "boundary_method": "original_asr_range",
+      "boundary_adjustments": []
+    },
+    {
+      "id": 2,
+      "start": 2.5,
+      "end": 3.0,
+      "japanese": "実際の音声を認識したものではありません。",
+      "asr_source_text": "実際の音声を認識したものではありません。",
+      "chinese": null,
+      "speaker": null,
+      "review_required": true,
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "boundary_method": "original_asr_range",
+      "boundary_adjustments": []
+    }
+  ]
+}

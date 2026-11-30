@@ -1,0 +1,101 @@
+{
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.5,
+      "text": "これはモック認識結果です。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 1,
+      "source_segment_id": 1,
+      "boundary_method": "original_asr_range"
+    },
+    {
+      "id": 2,
+      "start": 2.5,
+      "end": 5.0,
+      "text": "実際の音声を認識したものではありません。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 2,
+      "source_segment_id": 2,
+      "boundary_method": "original_asr_range"
+    },
+    {
+      "id": 3,
+      "start": 5.0,
+      "end": 7.5,
+      "text": "パイプラインの動作確認用テキスト。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 3,
+      "source_segment_id": 3,
+      "boundary_method": "original_asr_range"
+    },
+    {
+      "id": 4,
+      "start": 7.5,
+      "end": 8.0,
+      "text": "これはモック認識結果です。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 4,
+      "source_segment_id": 4,
+      "boundary_method": "original_asr_range"
+    }
+  ],
+  "decisions": [
+    {
+      "source_segment_id": 1,
+      "original_start": 0.0,
+      "original_end": 2.5,
+      "split": false,
+      "resulting_ids": [
+        1
+      ]
+    },
+    {
+      "source_segment_id": 2,
+      "original_start": 2.5,
+      "original_end": 5.0,
+      "split": false,
+      "resulting_ids": [
+        2
+      ]
+    },
+    {
+      "source_segment_id": 3,
+      "original_start": 5.0,
+      "original_end": 7.5,
+      "split": false,
+      "resulting_ids": [
+        3
+      ]
+    },
+    {
+      "source_segment_id": 4,
+      "original_start": 7.5,
+      "original_end": 8.0,
+      "split": false,
+      "resulting_ids": [
+        4
+      ]
+    }
+  ],
+  "overlaps": [],
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "_cache": {
+    "stage": "segmentation",
+    "version": 1,
+    "fingerprint": "400a76ad7ede5615c35d7969028b4344a035cc8e8e18bce236f25820333a6d6c",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "alignment_fingerprint": "d0ba99a673d649ede143bf70009b8061c03e5e8096adf296747959b442411a1f"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "task-mp4-demo",
+  "created_at": "2026-11-30T05:34:04+00:00",
+  "app_version": "0.1.0-mvp",
+  "input": {
+    "path": "E:\\ASR\\LocalSubtitle\\workspace\\input\\test_video.mp4",
+    "name": "test_video.mp4",
+    "suffix": ".mp4",
+    "size_bytes": 65908,
+    "sha256": "d3d234c3d838c27c412dd27d78d449d96d443d04d35586aca35e20477e0229fc"
+  },
+  "config": {
+    "backend": {
+      "mode": "local"
+    },
+    "asr": {
+      "backend": "mock",
+      "language": "ja",
+      "duration_hint": null
+    },
+    "alignment": {
+      "backend": "mock"
+    },
+    "audio": {
+      "preserve_original": true,
+      "working_format": "wav",
+      "preserve_channels": true,
+      "sample_rate_strategy": "source",
+      "sample_rate": null,
+      "channels_strategy": "source",
+      "channels": null,
+      "bitrate_strategy": "source",
+      "bitrate_kbps": null,
+      "save_source_audio": false,
+      "allow_wav_passthrough_without_ffmpeg": true,
+      "ffmpeg_path": null,
+      "ffprobe_path": null
+    },
+    "segmentation": {
+      "split_on_punctuation": true,
+      "tolerance_ms": 50,
+      "fix_minor_overlaps": false,
+      "min_segment_chars": 1
+    },
+    "correction": {
+      "dictionary": "correction_dictionary.json",
+      "enabled": true
+    },
+    "translation": {
+      "enabled": false,
+      "backend": "none"
+    },
+    "offline": {
+      "enabled": true,
+      "allow_runtime_download": false,
+      "allow_cloud_fallback": false
+    },
+    "storage": {
+      "target_gb": 10,
+      "hard_limit_gb": 15,
+      "reserve_gb": 1
+    },
+    "logging": {
+      "level": "INFO"
+    }
+  },
+  "config_fingerprint": "be1e201c6ece9c5dca0abdce5b2107e1635733631cb5ddb8cb2f75369a1d2efb",
+  "stage_versions": {
+    "metadata": 1,
+    "probe": 1,
+    "extract": 1,
+    "asr": 1,
+    "alignment": 1,
+    "segmentation": 1,
+    "correction": 1,
+    "final": 1
+  },
+  "_cache": {
+    "stage": "metadata",
+    "version": 1,
+    "fingerprint": "663426f5c64775d6157322e2f73849b5a7a13aed442b61e1b5e950bfe14be9cf",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "source_sha256": "d3d234c3d838c27c412dd27d78d449d96d443d04d35586aca35e20477e0229fc"
+    }
+  }
+}

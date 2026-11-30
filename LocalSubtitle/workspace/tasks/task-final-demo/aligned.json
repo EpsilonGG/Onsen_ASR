@@ -1,0 +1,57 @@
+{
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.5,
+      "text": "これはモック認識結果です。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 1
+    },
+    {
+      "id": 2,
+      "start": 2.5,
+      "end": 5.0,
+      "text": "実際の音声を認識したものではありません。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 2
+    },
+    {
+      "id": 3,
+      "start": 5.0,
+      "end": 7.5,
+      "text": "パイプラインの動作確認用テキスト。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 3
+    },
+    {
+      "id": 4,
+      "start": 7.5,
+      "end": 8.0,
+      "text": "これはモック認識結果です。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 4
+    }
+  ],
+  "metadata": {
+    "backend": "mock",
+    "model": null,
+    "is_forced_alignment": false,
+    "alignment_source": "mock_passthrough",
+    "warning": "Mock alignment: timestamps copied from ASR; this is NOT forced alignment."
+  },
+  "_cache": {
+    "stage": "alignment",
+    "version": 1,
+    "fingerprint": "d0ba99a673d649ede143bf70009b8061c03e5e8096adf296747959b442411a1f",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "source_sha256": "a8d4642f45aae7356d5d66bfaf8381a955531afee8468cf7b0424a738fa646da",
+      "asr_fingerprint": "744a3e13cd200b1b5e49c0153e9fee4ef0ed34e894ddd1de4a2119fc86b36ca2"
+    }
+  }
+}

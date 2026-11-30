@@ -1,0 +1,71 @@
+{
+  "task_id": "task-cli-demo",
+  "language": "ja",
+  "app_version": "0.1.0-mvp",
+  "generated_at": "2026-11-30T05:24:55+00:00",
+  "source": {
+    "path": "E:\\ASR\\LocalSubtitle\\workspace\\input\\sample_ja.wav",
+    "sha256": "6ae469988f519e532a2c79d61e02d68b474fcf85c2e4d79e0a7dbda84092e87c",
+    "audio_duration": 1.5
+  },
+  "asr": {
+    "backend": "mock",
+    "metadata": {
+      "backend": "mock",
+      "model": null,
+      "is_mock": true,
+      "mock_warning": "Mock output: for pipeline testing only; not a real Japanese transcription.",
+      "duration_source": "config",
+      "audio_duration": 1.5
+    }
+  },
+  "alignment": {
+    "backend": "mock",
+    "metadata": {
+      "backend": "mock",
+      "model": null,
+      "is_forced_alignment": false,
+      "alignment_source": "mock_passthrough",
+      "warning": "Mock alignment: timestamps copied from ASR; this is NOT forced alignment."
+    }
+  },
+  "translation": {
+    "enabled": false,
+    "status": "disabled",
+    "note": "No translation model ran; Chinese fields are null, never copied from Japanese."
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "warnings": [
+    "ffprobe not found; audio parameters were read from the WAV header only.",
+    "FFmpeg not found; WAV copied byte-for-byte as working audio."
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 1.5,
+      "japanese": "これはモック認識結果です。",
+      "asr_source_text": "これはモック認識結果です。",
+      "chinese": null,
+      "speaker": null,
+      "review_required": true,
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "boundary_method": "original_asr_range",
+      "boundary_adjustments": []
+    }
+  ],
+  "_cache": {
+    "stage": "final",
+    "version": 1,
+    "fingerprint": "701ea076a19248d36a62bd93e64d7bfc7f2a94f3d2a371081a1da0e936f57605",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "correction_fingerprint": "ec4e7a6b5e619b4cdb1f94f2e56c5220f4a33119613f7e7263964c125bc5fd0a"
+    }
+  }
+}

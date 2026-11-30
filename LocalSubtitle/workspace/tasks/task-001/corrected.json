@@ -1,0 +1,32 @@
+{
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 1.5,
+      "text": "これはモック認識結果です。",
+      "alignment_source": "mock_passthrough",
+      "is_forced_alignment": false,
+      "original_asr_segment_id": 1,
+      "source_segment_id": 1,
+      "boundary_method": "original_asr_range",
+      "original_japanese": "これはモック認識結果です。",
+      "japanese": "これはモック認識結果です。"
+    }
+  ],
+  "metadata": {
+    "enabled": true,
+    "term_count": 0,
+    "changes": [],
+    "note": "Original ASR text is preserved in asr_raw.json."
+  },
+  "_cache": {
+    "stage": "correction",
+    "version": 1,
+    "fingerprint": "ec4e7a6b5e619b4cdb1f94f2e56c5220f4a33119613f7e7263964c125bc5fd0a",
+    "app_version": "0.1.0-mvp",
+    "inputs": {
+      "segmentation_fingerprint": "b769aa4a926b3982ce343614545d2626a1516f0cee5ef90cd63c3c48cc181dd3"
+    }
+  }
+}
