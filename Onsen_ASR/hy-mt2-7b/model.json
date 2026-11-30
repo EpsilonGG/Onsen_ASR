@@ -1,0 +1,13 @@
+{
+  "name": "hy-mt2-7b",
+  "category": "translator",
+  "version": "Hy-MT2-7B-GGUF",
+  "source_url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF",
+  "license": "apache-2.0",
+  "params": "7B",
+  "estimated_size": "quantized GGUF, multiple sizes",
+  "cloud_recommended": true,
+  "role": "Higher-quality translation on cloud GPU",
+  "weights_included": false,
+  "notes": "Apache-2.0. Suitable where commercial use is required."
+}

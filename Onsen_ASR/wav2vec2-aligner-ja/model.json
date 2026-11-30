@@ -1,0 +1,13 @@
+{
+  "name": "wav2vec2-aligner-ja",
+  "category": "aligner",
+  "version": "language-specific CTC forced aligner",
+  "source_url": "https://github.com/CrispStrobe/CrispASR",
+  "license": "verify exact checkpoint",
+  "params": "CTC aligner",
+  "estimated_size": "quantized GGUF typically hundreds of MB",
+  "cloud_recommended": false,
+  "role": "Forced alignment reference implementation",
+  "weights_included": false,
+  "notes": "Verify leading silence, audio boundaries and Japanese tokenization. Cloud optional."
+}

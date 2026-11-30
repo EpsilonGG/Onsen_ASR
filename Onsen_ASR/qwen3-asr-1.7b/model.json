@@ -1,0 +1,13 @@
+{
+  "name": "qwen3-asr-1.7b",
+  "category": "asr",
+  "version": "Qwen3-ASR-1.7B",
+  "source_url": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+  "license": "apache-2.0",
+  "params": "~2.35B",
+  "estimated_size": "~4.7GB BF16; ~2.1GB at 4-bit",
+  "cloud_recommended": true,
+  "role": "Multilingual ASR on cloud GPU",
+  "weights_included": false,
+  "notes": "Common deployment guidance requires AVX2 and recommends 16GB RAM; not viable on the current local host."
+}

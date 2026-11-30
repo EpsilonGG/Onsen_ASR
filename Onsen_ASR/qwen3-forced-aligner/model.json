@@ -1,0 +1,13 @@
+{
+  "name": "qwen3-forced-aligner",
+  "category": "aligner",
+  "version": "to verify",
+  "source_url": "to verify",
+  "license": "to verify",
+  "params": "to verify",
+  "estimated_size": "to verify",
+  "cloud_recommended": false,
+  "role": "Multilingual alignment comparison candidate",
+  "weights_included": false,
+  "notes": "Reserved; no installation or verification performed."
+}

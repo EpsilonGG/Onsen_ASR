@@ -1,0 +1,13 @@
+{
+  "name": "kotoba-whisper-v2.0",
+  "category": "asr",
+  "version": "v2.0",
+  "source_url": "https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0",
+  "license": "apache-2.0",
+  "params": "756M",
+  "estimated_size": "1.52GB safetensors; GGML q4_0 ~444MB",
+  "cloud_recommended": false,
+  "role": "Preferred local CPU ASR candidate; cloud optional",
+  "weights_included": false,
+  "notes": "Japanese-specialized distilled Whisper. Measure CPU RTF/CER without AVX2 before use."
+}

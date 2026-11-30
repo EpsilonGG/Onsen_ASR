@@ -1,0 +1,13 @@
+{
+  "name": "hy-mt2-1.8b",
+  "category": "translator",
+  "version": "Hy-MT2-1.8B-GGUF",
+  "source_url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF",
+  "license": "apache-2.0",
+  "params": "1.8B",
+  "estimated_size": "Q4_K_M ~1.13GB; 1.25-bit ~440MB",
+  "cloud_recommended": false,
+  "role": "Lightweight independent translation comparison",
+  "weights_included": false,
+  "notes": "Supports 33 languages including Japanese; Apache-2.0 allows commercial use."
+}

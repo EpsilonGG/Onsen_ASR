@@ -1,0 +1,13 @@
+{
+  "name": "sakura-7b",
+  "category": "translator",
+  "version": "Sakura-7B-Qwen2.5-v1.0-GGUF",
+  "source_url": "https://huggingface.co/SakuraLLM/Sakura-7B-Qwen2.5-v1.0-GGUF",
+  "license": "cc-by-nc-sa-4.0 (non-commercial)",
+  "params": "7B",
+  "estimated_size": "8-10GB VRAM recommended",
+  "cloud_recommended": true,
+  "role": "Higher-quality ACGN translation on cloud GPU",
+  "weights_included": false,
+  "notes": "Non-commercial only. Verify exact model card before deployment."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "sakura-1.5b",
+  "category": "translator",
+  "version": "Sakura-1.5B-Qwen2.5-v1.0-GGUF",
+  "source_url": "https://huggingface.co/SakuraLLM/Sakura-1.5B-Qwen2.5-v1.0-GGUF",
+  "license": "cc-by-nc-sa-4.0 (non-commercial)",
+  "params": "1.5B",
+  "estimated_size": "quantized GGUF, about 1-2GB",
+  "cloud_recommended": false,
+  "role": "Local-first ACGN translation candidate",
+  "weights_included": false,
+  "notes": "Non-commercial restriction applies in cloud deployments too."
+}

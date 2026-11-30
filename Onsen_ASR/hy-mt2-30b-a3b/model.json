@@ -1,0 +1,13 @@
+{
+  "name": "hy-mt2-30b-a3b",
+  "category": "translator",
+  "version": "Hy-MT2-30B-A3B",
+  "source_url": "https://huggingface.co/tencent/Hy-MT2-30B-A3B",
+  "license": "apache-2.0",
+  "params": "30B-A3B MoE",
+  "estimated_size": "large; cloud GPU required",
+  "cloud_recommended": true,
+  "role": "High-demand cloud translation",
+  "weights_included": false,
+  "notes": "Apache-2.0. Recommended only for cloud scenarios with sufficient VRAM."
+}

@@ -1,0 +1,13 @@
+{
+  "name": "cohere-transcribe-2b",
+  "category": "asr",
+  "version": "cohere-transcribe-03-2026 (Japanese-capable base)",
+  "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
+  "license": "apache-2.0",
+  "params": "2B",
+  "estimated_size": "~4GB+ BF16",
+  "cloud_recommended": true,
+  "role": "High-accuracy Japanese ASR on cloud GPU",
+  "weights_included": false,
+  "notes": "Supports ja; no built-in timestamps or diarization. Local use on 8GB/no-AVX2 host is not recommended."
+}
